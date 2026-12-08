@@ -51,6 +51,16 @@ Two identities keep review activity off the account that authors code changes:
 
 `forgejo_review` falls back to the code token when no reviewer identity is configured.
 
+## Dependency updates
+
+Renovate runs on the Forgejo instance with `requireConfig: required`, so this repository
+opts in by carrying `renovate.json` (`config:recommended`). There is nothing to install:
+`@earendil-works/pi-ai`, `@earendil-works/pi-coding-agent`, and `typebox` are optional
+peer dependencies, resolved at runtime from the host's bundled modules, so their ranges
+are compatibility floors rather than installable copies. Renovate bumps those floors on
+new releases; the repository has no CI pipeline, so verify a PR by re-linking the plugin
+(`omp plugin link "$PWD"`) and exercising the affected tool.
+
 ## Notes
 
 - Git content changes stay ordinary `git` operations; the API token is for issues, PRs,
