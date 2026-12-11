@@ -22,10 +22,10 @@ Both agents install directly from this repository and resolve the manifest entri
 
 ```sh
 # omp
-omp plugin install 'ssh://git@git.home.dsiebel.de/OSS/omp-forgejo.git#v0.1.0'
+omp plugin install 'https://github.com/dsiebel/omp-forgejo.git#v0.1.0'
 
 # pi
-pi install      'ssh://git@git.home.dsiebel.de/OSS/omp-forgejo.git#v0.1.0'
+pi install      'https://github.com/dsiebel/omp-forgejo.git#v0.1.0'
 ```
 
 Pin a tag or commit for reproducible hosts. `omp plugin upgrade omp-forgejo` only moves
