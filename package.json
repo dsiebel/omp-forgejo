@@ -1,6 +1,6 @@
 {
   "name": "omp-forgejo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Forgejo tools for omp and pi: issues, pull requests, reviews, repository metadata, and commit status",
   "license": "MIT",
   "type": "module",
