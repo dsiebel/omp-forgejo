@@ -56,3 +56,7 @@ Two identities keep review activity off the account that authors code changes:
 - Git content changes stay ordinary `git` operations; the API token is for issues, PRs,
   reviews, and metadata, not Git authentication.
 - `pr-status` reports Forgejo commit statuses, not Woodpecker pipeline logs or artifacts.
+
+## License
+
+MIT

@@ -2,6 +2,7 @@
   "name": "omp-forgejo",
   "version": "0.1.0",
   "description": "Forgejo tools for omp and pi: issues, pull requests, reviews, repository metadata, and commit status",
+  "license": "MIT",
   "type": "module",
   "omp": {
     "extensions": ["./src/index.ts"]
