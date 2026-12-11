@@ -29,7 +29,6 @@ import { StringEnum } from "@earendil-works/pi-ai";
 import { defineTool, type ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import { type Static, Type } from "typebox";
 
-const DEFAULT_URL = "https://forgejo.home.dsiebel.de";
 const DEFAULT_LIMIT = 20;
 const MAX_LIMIT = 100;
 
@@ -40,7 +39,13 @@ type ForgejoContext = {
 };
 
 function getBaseUrl(): string {
-	return (process.env.FORGEJO_URL || DEFAULT_URL).replace(/\/+$/, "");
+	const url = process.env.FORGEJO_URL?.trim();
+	if (!url) {
+		throw new Error(
+			"FORGEJO_URL is not set. Point it at your Forgejo instance, e.g. FORGEJO_URL=https://git.example.com.",
+		);
+	}
+	return url.replace(/\/+$/, "");
 }
 
 type TokenRole = "code" | "review";

@@ -40,7 +40,9 @@ omp plugin link /path/to/omp-forgejo
 
 ## Configuration
 
-Set `FORGEJO_URL` to override the default `https://forgejo.home.dsiebel.de`.
+Set `FORGEJO_URL` to your Forgejo instance URL, for example
+`https://git.example.com`. There is no default; the tools fail with an error when it is
+unset.
 
 Two identities keep review activity off the account that authors code changes:
 
